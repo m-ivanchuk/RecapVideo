@@ -1,0 +1,50 @@
+================================================================================
+           HOW TO RUN RECAPVIDEO APP (STREAMLIT)
+================================================================================
+
+FIRST-TIME SETUP:
+    macOS / Linux:
+        python3 -m venv .venv
+        source .venv/bin/activate
+        pip install -r requirements.txt
+        cp .env.example .env    # then put your GEMINI_API_KEY inside .env
+
+    Windows (PowerShell):
+        python -m venv .venv
+        .venv\Scripts\Activate.ps1
+        pip install -r requirements.txt
+        copy .env.example .env  # then put your GEMINI_API_KEY inside .env
+
+    (In the Web UI you can also paste your Gemini API Key directly in the sidebar.)
+
+
+RUN WEB UI (macOS / Linux):
+    Method 1 (recommended):
+        ./run.sh
+        (or: bash run.sh)
+
+    Method 2 (manual activation):
+        source .venv/bin/activate
+        streamlit run app.py
+
+    Method 3 (direct path):
+        .venv/bin/streamlit run app.py
+
+
+RUN WEB UI (Windows):
+    .venv\Scripts\Activate.ps1
+    streamlit run app.py
+
+
+OPEN IN BROWSER:
+    http://localhost:8501
+
+STOP SERVER:
+    Press Ctrl + C in terminal
+
+
+CLI USAGE:
+    python cli.py -i
+    python cli.py --project my_game --url "https://youtu.be/VIDEO_ID" --pdf
+    python cli.py --project my_game --meta --pdf
+================================================================================
